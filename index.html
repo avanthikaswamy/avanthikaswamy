@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avanthika Swamy - Organisational Psychology Researcher</title>
+    <meta name="description" content="Organisational Psychology researcher focused on workplace wellbeing and resilience. MSc, University of Leeds.">
+    <meta property="og:title" content="Avanthika Swamy – Organisational Psychology Researcher">
+    <meta property="og:description" content="Wellbeing & Resilience • Occupational Test User">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="data:,">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --grad-start: #e6f2ff;   /* very light pastel blue */
+            --grad-mid: #a8d4ff;     /* adjusted for better gradient */
+            --grad-end: #80c1ff;     /* medium-light professional blue */
+            --brand: #2762c2;        /* headings/links */
+            --accent: #38b27f;       /* softer green for better harmony */
+            --navy: #2762c2;         /* keeping for consistency */
+            --slate: #2d3748;
+            --green: #38b27f;        /* updated to softer green */
+            --light-gray: #f9fbfd;   /* subtle off-white background */
+            --text-primary: #1f2937; /* dark gray for body text */
+            --text-on-hero: #0f172a; /* deep navy-gray for hero text */
+            --text-secondary: #666;
+            --border-light: #e5e7eb;
+            --shadow-sm: 0 2px 10px rgba(0,0,0,0.05);
+            --shadow-md: 0 10px 24px rgba(0,0,0,0.10);
+            --shadow-lg: 0 10px 30px rgba(0,0,0,0.15);
+            --spacing-xs: 8px;
+            --spacing-sm: 16px;
+            --spacing-md: 24px;
+            --spacing-lg: 32px;
+            --spacing-xl: 48px;
+        }
+        
+        /* Accessibility - Reduced motion */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+        
+        body {
+            font-family: "Inter", sans-serif;
+            line-height: 1.6;
+            color: var(--text-primary);
+            background: var(--light-gray);
+        }
+        
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: white;
+            box-shadow: var(--shadow-sm);
+            z-index: 1000;
+            padding: 1rem 0;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: var(--text-primary);
+            font-weight: 500;
+            transition: color 0.2s;
+            padding-bottom: 2px;
+            position: relative;
+        }
+        
+        nav a:hover {
+            color: var(--navy);
+        }
+        
+        nav a.active {
+            color: var(--navy);
+            border-bottom: 2px solid var(--navy);
+        }
+        
+        nav a:focus-visible,
+        .btn:focus-visible {
+            outline: 3px solid var(--navy);
+            outline-offset: 2px;
+            border-radius: 6px;
+        }
+        
+        /* Sections */
+        section {
+            padding: 80px 0;
+            scroll-margin-top: 80px;
+        }
+        
+        section + section {
+            border-top: 1px solid var(--border-light);
+        }
+        
+        /* Hero Section */
+        .hero {
+            background:
+                radial-gradient(circle at 30% 30%, rgba(255,255,255,0.4), transparent 60%),
+                linear-gradient(135deg, #e6f2ff 0%, #a8d4ff 40%, #80c1ff 100%);
+            color: var(--text-on-hero);
+            padding: 120px 20px 80px;
+            text-align: left;
+            margin-top: 50px;
+            border: none;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+            gap: 60px;
+        }
+        
+        .hero-text {
+            flex: 1;
+            max-width: 600px;
+        }
+        
+        .hero-avatar {
+            flex: 0 0 300px;
+            text-align: center;
+        }
+        
+        .hero-avatar img {
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            filter: brightness(1.1) contrast(1.1);
+            animation: fadeInUp 1s 0.3s both;
+            border-radius: 16px;
+            border: 3px solid #fff;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            background: #fff;
+            padding: 12px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .hero-avatar img:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 28px rgba(0,0,0,0.2);
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: 0.2px;
+            color: var(--brand);
+            animation: fadeInUp 1s;
+            text-align: left;
+        }
+        
+        .hero-title {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            opacity: 0.9;
+            color: var(--text-on-hero);
+            animation: fadeInUp 1s 0.1s both;
+        }
+        
+        .hero-tagline {
+            font-size: 1rem;
+            opacity: 0.9;
+            margin-bottom: 1rem;
+            color: var(--text-on-hero);
+            animation: fadeInUp 1s 0.2s both;
+        }
+        
+        .hero-quote {
+            font-size: 1.1rem;
+            font-style: italic;
+            color: var(--brand);
+            margin-bottom: 2rem;
+            padding-left: 1rem;
+            border-left: 3px solid var(--accent);
+            animation: fadeInUp 1s 0.3s both;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+            color: var(--text-on-hero);
+            animation: fadeInUp 1s 0.2s both;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            animation: fadeInUp 1s 0.4s both;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+        }
+        
+        @media (max-width: 768px) {
+            .hero-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 30px;
+            }
+            
+            .hero-text {
+                text-align: center;
+            }
+            
+            .hero h1 {
+                text-align: center;
+            }
+            
+            .hero-avatar {
+                flex: 0 0 auto;
+                max-width: 250px;
+            }
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--spacing-md);
+        }
+        
+        /* Section Styling */
+        .section-title {
+            font-size: 2.4rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--brand);
+            letter-spacing: 0.2px;
+            font-weight: 600;
+        }
+        
+        /* Text Justification for Body Content */
+        .about-content p,
+        .research-details p,
+        .timeline-content p {
+            text-align: justify;
+            text-justify: inter-word;
+        }
+        
+        /* About Section */
+        .about-content {
+            max-width: 900px;
+            margin: 0 auto 3rem;
+            font-size: 1.08rem;
+            line-height: 1.8;
+        }
+        
+        .skills-icons {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .skill-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow-sm);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        
+        .skill-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .skill-icon {
+            font-size: 3rem;
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+        
+        .skill-card h3 {
+            color: var(--navy);
+            text-align: center;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+        
+        .skill-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .skill-list li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        
+        .skill-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--green);
+            font-weight: bold;
+        }
+        
+        /* Research Cards */
+        .research-grid {
+            display: grid;
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        @media (min-width: 960px) {
+            .research-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+        
+        .research-card {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: var(--shadow-sm);
+            transition: box-shadow 0.2s, transform 0.2s;
+        }
+        
+        .research-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .research-card h3 {
+            color: var(--navy);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+        
+        .research-meta {
+            display: flex;
+            gap: 2rem;
+            margin: 1rem 0;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+        
+        .research-brief {
+            margin: 1rem 0;
+        }
+        
+        .research-details {
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border-light);
+        }
+        
+        .research-details p,
+        .research-details ul {
+            margin-bottom: 1rem;
+        }
+        
+        .research-details ul {
+            margin-left: 20px;
+        }
+        
+        .tag {
+            display: inline-block;
+            padding: 5px 15px;
+            background: #edf2f7;
+            color: #475569;
+            border-radius: 20px;
+            margin-right: 0.5rem;
+            margin-top: 0.5rem;
+            font-size: 0.85rem;
+            letter-spacing: 0.2px;
+        }
+        
+        /* Timeline */
+        .timeline {
+            position: relative;
+            padding: 2rem 0;
+        }
+        
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 2px;
+            background: #cbd5e1;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -1px;
+        }
+        
+        .timeline-item {
+            padding: 10px 40px;
+            position: relative;
+            background: inherit;
+            width: 50%;
+        }
+        
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            right: -10px;
+            background: #94d3ac;
+            border-radius: 50%;
+            top: 20px;
+        }
+        
+        .left {
+            left: 0;
+        }
+        
+        .right {
+            left: 50%;
+        }
+        
+        .right::after {
+            left: -10px;
+        }
+        
+        .timeline-content {
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: var(--shadow-sm);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        
+        .timeline-content:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        /* Contact Section */
+        .contact {
+            background: linear-gradient(135deg, var(--brand) 0%, #1e4db8 100%);
+            color: white;
+            text-align: center;
+        }
+        
+        .contact .section-title {
+            color: white;
+        }
+        
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .contact-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.2rem;
+            transition: opacity 0.2s;
+        }
+        
+        .contact-links a:hover {
+            opacity: 0.8;
+        }
+        
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                gap: 1rem;
+                align-items: center;
+            }
+            
+            .skills-icons {
+                grid-template-columns: 1fr;
+            }
+            
+            .research-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .timeline::after {
+                left: 31px;
+            }
+            
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+            
+            .timeline-item::after {
+                left: 21px;
+            }
+            
+            .right {
+                left: 0%;
+            }
+            
+            .container {
+                padding: 0 var(--spacing-sm);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#research" class="nav-link">Research</a></li>
+            <li><a href="#experience" class="nav-link">Experience</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Avanthika Swamy</h1>
+                    <p class="hero-title">Organisational Psychology Researcher</p>
+                    <p class="hero-tagline">Wellbeing & Resilience | Occupational Test User</p>
+                    <p class="hero-quote">"I design evidence-based wellbeing programmes that improve engagement and reduce burnout."</p>
+                    <a href="#research" class="btn">View My Research</a>
+                </div>
+                <div class="hero-avatar">
+                    <img src="image2.png" alt="Avanthika Swamy" fetchpriority="high">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p style="margin-bottom: 1.5rem;">I am an Organisational Psychology researcher with an MSc from the University of Leeds and over two years of experience managing large-scale projects in both public and private sectors. My research focuses on workplace wellbeing, organizational resilience, and evidence-based interventions that create meaningful impact.</p>
+                
+                <p style="margin-bottom: 1.5rem;">With published research in IEEE proceedings on psychological stress assessment and extensive experience coordinating multi-site projects for Birmingham City Council (4,000+ employees), I bring a unique combination of academic rigor and practical implementation skills. My expertise spans quantitative and qualitative research methods, psychometric assessment, and stakeholder engagement across complex organizational environments.</p>
+                
+                <p>I am passionate about translating research insights into actionable strategies that enhance employee wellbeing and organizational effectiveness, particularly in high-stress operational contexts.</p>
+            </div>
+            
+            <div class="skills-icons">
+                <div class="skill-card">
+                    <div class="skill-icon">📊</div>
+                    <h3>Statistical Analysis</h3>
+                    <ul class="skill-list">
+                        <li>SPSS (Advanced) - Process Macro, Syntax Programming</li>
+                        <li>Exploratory Factor Analysis (Principal Axis Factoring)</li>
+                        <li>Hierarchical Multiple Regression</li>
+                        <li>Mediation & Moderation Analysis (Hayes Models)</li>
+                        <li>Bootstrapping Techniques (5,000 samples)</li>
+                        <li>One-way ANOVA & Post-hoc Tests</li>
+                        <li>Reliability Analysis (α = .764-.874)</li>
+                    </ul>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">🧠</div>
+                    <h3>Psychometrics & Wellbeing</h3>
+                    <ul class="skill-list">
+                        <li>Level A/B Occupational Testing Certified</li>
+                        <li>Connor-Davidson Resilience Scale Administration</li>
+                        <li>Subjective Wellbeing Inventory</li>
+                        <li>Organizational Support & Commitment Scales</li>
+                        <li>Work Engagement Assessment (UWES)</li>
+                        <li>Mental Health Intervention Design</li>
+                        <li>Post-experiment Report Assessment</li>
+                    </ul>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">📈</div>
+                    <h3>Project Management</h3>
+                    <ul class="skill-list">
+                        <li>Multi-site Coordination</li>
+                        <li>Risk Assessment & Mitigation Strategies</li>
+                        <li>Training Delivery (30+ sessions)</li>
+                        <li>Workshop Facilitation (500+ participants)</li>
+                        <li>Monthly Milestone & Progress Reporting</li>
+                        <li>Cross-functional Team Leadership</li>
+                        <li>Stakeholder Synthesis & Communication</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Section -->
+    <section id="research" style="background: var(--light-gray);">
+        <div class="container">
+            <h2 class="section-title">Research Portfolio</h2>
+            <p style="text-align: center; margin-bottom: 3rem;">Click on any research project to explore detailed methodology and findings</p>
+            
+            <div class="research-grid">
+                <!-- IEEE Paper -->
+                <div class="research-card">
+                    <h3>🏆 IEEE Published: Deep Learning Models for Psychological Stress Assessment</h3>
+                    <div class="research-meta">
+                        <span>📍 IEEE Conference</span>
+                        <span>👥 Co-author</span>
+                    </div>
+                    <div class="research-brief">
+                        <p>Innovative interdisciplinary research using EEG signals and deep learning to identify psychological stress and disorders.</p>
+                    </div>
+                    <div style="margin: 1rem 0;">
+                        <span class="tag">EEG Signal Processing</span>
+                        <span class="tag">Deep Learning</span>
+                        <span class="tag">Literature Review</span>
+                    </div>
+                    <div class="research-details">
+                        <p><strong>Full Citation:</strong> Balaji, R.S.L., Swamy, A., Batumalay, M., Yingthawornsuk, T., & Suwannakhun, S. (2025). A study of deep learning models for identifying and estimating psychological stress and disorders using electroencephalogram signals. IEEE Conference Proceedings. DOI: 979-8-3315-4395-2/25</p>
+                        
+                        <p><strong>Research Contribution:</strong> Conducted comprehensive literature review on psychological stress assessment methodologies, synthesizing findings from neuroscience and machine learning domains to establish theoretical framework.</p>
+                        
+                        <p><strong>Impact:</strong> This research advances the field of objective stress measurement, offering potential applications in clinical settings, workplace wellbeing monitoring, and preventive mental health interventions.</p>
+                        
+                        <p style="margin-top: 1.5rem;">
+                            <a href="https://ieeexplore.ieee.org/document/10987853" target="_blank" rel="noopener noreferrer" style="display: inline-block; padding: 8px 20px; background: var(--brand); color: white; text-decoration: none; border-radius: 5px; font-size: 0.9rem; transition: opacity 0.2s;">View Publication →</a>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Dissertation -->
+                <div class="research-card">
+                    <h3>MSc Dissertation: Exploring the Influence of Perceived Organizational Support on Organizational Citizenship Behaviour</h3>
+                    <div class="research-meta">
+                        <span>👥 N=143</span>
+                        <span>📍 University of Leeds</span>
+                    </div>
+                    <div class="research-brief">
+                        <p>The Mediating Role of Work Engagement and the Moderating Role of Work Overload in Corporate Work Context</p>
+                    </div>
+                    <div style="margin: 1rem 0;">
+                        <span class="tag">Hayes Process Macro</span>
+                        <span class="tag">Mediation Analysis</span>
+                        <span class="tag">Moderation Analysis</span>
+                        <span class="tag">Bootstrapping (5,000)</span>
+                    </div>
+                    <div class="research-details">
+                        <p><strong>Full Title:</strong> "Exploring the Influence of Perceived Organizational Support on Organizational Citizenship Behaviour: The Mediating Role of Work Engagement and the Moderating Role of Work Overload in Corporate Work Context"</p>
+                        
+                        <p><strong>Methodology:</strong> Quantitative cross-sectional design using validated scales:</p>
+                        <ul style="margin-left: 20px;">
+                            <li>Perceived Organizational Support Scale (8 items)</li>
+                            <li>Utrecht Work Engagement Scale (UWES-9)</li>
+                            <li>Organizational Citizenship Behavior Checklist (OCB-C)</li>
+                            <li>Reilly's Role Overload Scale</li>
+                        </ul>
+                        
+                        <p><strong>Statistical Analysis:</strong> Hayes Process Macro (Model 4 for mediation, Model 14 for moderated mediation), bootstrapping with 5,000 samples</p>
+                        
+                        <p><strong>Key Findings:</strong></p>
+                        <ul style="margin-left: 20px;">
+                            <li>Work engagement significantly mediates POS-OCB relationship (indirect effect = 0.281, 95% CI [0.149, 0.429])</li>
+                            <li>Work overload did not moderate the mediation pathway as hypothesized</li>
+                            <li>Direct effect of POS on OCB remained significant even with mediator</li>
+                        </ul>
+                        
+                        <p><strong>Practical Implications:</strong> Organizations should prioritize engagement initiatives as a mechanism to translate support into positive workplace behaviors, particularly in high-stress environments.</p>
+                        
+                        <p style="margin-top: 1.5rem;">
+                            <a href="https://drive.google.com/file/d/1u26Fd68r7kpubnEYMxDYCpq1EQiuhsCw/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="display: inline-block; padding: 8px 20px; background: var(--brand); color: white; text-decoration: none; border-radius: 5px; font-size: 0.9rem; transition: opacity 0.2s;">Read Full Dissertation →</a>
+                        </p>
+                        
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">Mediation Analysis</span>
+                            <span class="tag">Process Macro</span>
+                            <span class="tag">Wellbeing</span>
+                            <span class="tag">Quantitative</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gaming Addiction Paper -->
+                <div class="research-card">
+                    <h3>Conference Presentation: Gaming Addiction & Family Communication</h3>
+                    <div class="research-meta">
+                        <span>📍 INSPA Conference</span>
+                        <span>👥 Co-author</span>
+                    </div>
+                    <div class="research-brief">
+                        <p>Investigated differences in self-concept clarity and family communication patterns among students with gaming addiction.</p>
+                    </div>
+                    <div style="margin: 1rem 0;">
+                        <span class="tag">Comparative Analysis</span>
+                        <span class="tag">Self-Concept Clarity Scale</span>
+                        <span class="tag">Family Communication Patterns</span>
+                    </div>
+                    <div class="research-details">
+                        <p><strong>Full Citation:</strong> Swamy, A., John, K.T.I., George, M., Aaravind, S., Ekka, U.A., Sumathi, D., & Jemmy, S. (2021). Gaming addiction among high school and higher secondary male students: Differences in self-concept clarity and family communication patterns. Presented at INSPA Conference.</p>
+                        
+                        <p><strong>Research Focus:</strong> Examined the psychological and social factors associated with gaming addiction in adolescent males, specifically exploring how self-concept clarity and family dynamics influence addictive behaviors.</p>
+                        
+                        <p><strong>Contribution to Wellbeing Research:</strong> This study contributes to understanding digital wellbeing and the role of family systems in preventing and addressing behavioral addictions among youth.</p>
+                        
+                        <p><strong>Implications:</strong> Findings inform interventions for gaming addiction that incorporate family therapy approaches and identity development support.</p>
+                        
+                        <p style="margin-top: 1.5rem;">
+                            <a href="https://drive.google.com/file/d/1BJ_2_MgONIR6YLWAqVa1jkiUnJ1phzq4/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="display: inline-block; padding: 8px 20px; background: var(--brand); color: white; text-decoration: none; border-radius: 5px; font-size: 0.9rem; transition: opacity 0.2s;">View Presentation →</a>
+                        </p>
+                        
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">Mental Health</span>
+                            <span class="tag">Adolescent Psychology</span>
+                            <span class="tag">Family Systems</span>
+                            <span class="tag">Digital Wellbeing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Research Design Project -->
+                <div class="research-card">
+                    <h3>Research Design: Overqualification & Organizational Justice</h3>
+                    <div class="research-meta">
+                        <span>📍 University of Leeds</span>
+                        <span>📊 Proposed N=200</span>
+                    </div>
+                    <div class="research-brief">
+                        <p>Developed comprehensive research proposal examining how organizational justice moderates the relationship between perceived overqualification and citizenship behaviors.</p>
+                    </div>
+                    <div style="margin: 1rem 0;">
+                        <span class="tag">Hayes Process Model 1</span>
+                        <span class="tag">Moderation Analysis</span>
+                        <span class="tag">Power Analysis</span>
+                    </div>
+                    <div class="research-details">
+                        <p><strong>Research Question:</strong> Does organizational justice moderate the relationship between perceived overqualification and organizational citizenship behavior in UK corporate employees?</p>
+                        
+                        <p><strong>Theoretical Framework:</strong></p>
+                        <ul style="margin-left: 20px;">
+                            <li>Person-Job Fit Theory</li>
+                            <li>Relative Deprivation Theory</li>
+                            <li>Social Exchange Theory</li>
+                        </ul>
+                        
+                        <p><strong>Proposed Methodology:</strong></p>
+                        <ul style="margin-left: 20px;">
+                            <li>Cross-sectional quantitative design</li>
+                            <li>Target sample: 200 UK corporate employees with supervisors</li>
+                            <li>Instruments: Scale of Perceived Overqualification (SPOQ), Organizational Citizenship Behavior Checklist (OCB-C), Colquitt's Organizational Justice Scale</li>
+                            <li>Analysis: Hayes Process Model 1 for moderation</li>
+                        </ul>
+                        
+                        <p><strong>Expected Contributions:</strong> This research would provide insights into managing overqualified employees through fairness perceptions, offering practical strategies for retaining talented workers who may feel underutilized.</p>
+                        
+                        <p><strong>Skills Demonstrated:</strong> Research design, literature synthesis, hypothesis development, power analysis, sampling strategy development</p>
+                        
+                        <p style="margin-top: 1.5rem;">
+                            <a href="https://drive.google.com/file/d/15yteT5-FOYUYHiMEHlcG_8MXC9rFXTE5/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="display: inline-block; padding: 8px 20px; background: var(--brand); color: white; text-decoration: none; border-radius: 5px; font-size: 0.9rem; transition: opacity 0.2s;">View Research Proposal →</a>
+                        </p>
+                        
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">Research Design</span>
+                            <span class="tag">Moderation Analysis</span>
+                            <span class="tag">Organizational Justice</span>
+                            <span class="tag">Scale Development</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MindBridge Project -->
+                <div class="research-card">
+                    <h3>MindBridge Consulting: Mixed-Methods Sustainability Assessment</h3>
+                    <div class="research-meta">
+                        <span>👥 200+ participants</span>
+                        <span>📍 University of Leeds</span>
+                    </div>
+                    <div class="research-brief">
+                        <p>Conducted comprehensive wellbeing and sustainability assessment for University Sustainability Office using mixed-methods approach.</p>
+                    </div>
+                    <div style="margin: 1rem 0;">
+                        <span class="tag">Quantitative Surveys</span>
+                        <span class="tag">Thematic Analysis</span>
+                        <span class="tag">Plan-Do-Check-Act</span>
+                    </div>
+                    <div class="research-details">
+                        <p><strong>Client:</strong> University of Leeds Sustainability Office</p>
+                        
+                        <p><strong>Objectives:</strong></p>
+                        <ul style="margin-left: 20px;">
+                            <li>Assess student sustainability skills and awareness</li>
+                            <li>Evaluate wellbeing impacts of sustainability initiatives</li>
+                            <li>Identify gaps between knowledge and action</li>
+                            <li>Develop strategic recommendations for engagement</li>
+                        </ul>
+                        
+                        <p><strong>Methodology:</strong></p>
+                        <ul style="margin-left: 20px;">
+                            <li>Quantitative surveys with 200+ students</li>
+                            <li>Open-ended questions for qualitative insights</li>
+                            <li>Thematic analysis of qualitative responses</li>
+                            <li>Integration of data streams for comprehensive understanding</li>
+                        </ul>
+                        
+                        <p><strong>Theoretical Application:</strong></p>
+                        <ul style="margin-left: 20px;">
+                            <li>Plan-Do-Check-Act (PDCA) Cycle for continuous improvement</li>
+                            <li>Knowing-Doing Gap theory to understand behavior change barriers</li>
+                        </ul>
+                        
+                        <p><strong>Deliverables:</strong></p>
+                        <ul style="margin-left: 20px;">
+                            <li>Comprehensive research report with data visualizations</li>
+                            <li>Monthly progress updates to stakeholders</li>
+                            <li>Strategic recommendations adopted by university leadership</li>
+                            <li>Presentation to sustainability committee</li>
+                        </ul>
+                        
+                        <p><strong>Impact:</strong> Recommendations led to redesign of sustainability engagement programs, reaching 1,000+ students in subsequent initiatives.</p>
+                        
+                        <p style="margin-top: 1.5rem;">
+                            <a href="https://drive.google.com/file/d/1TR3hixFTPNnaugjmuQy2c5BA2agcfN8a/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="display: inline-block; padding: 8px 20px; background: var(--brand); color: white; text-decoration: none; border-radius: 5px; font-size: 0.9rem; transition: opacity 0.2s;">View Report →</a>
+                        </p>
+                        
+                        <div style="margin-top: 1rem;">
+                            <span class="tag">Mixed Methods</span>
+                            <span class="tag">Consulting</span>
+                            <span class="tag">Thematic Analysis</span>
+                            <span class="tag">Strategic Planning</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section id="experience" style="background: white;">
+        <div class="container">
+            <h2 class="section-title">Professional Journey & Education</h2>
+            <div class="timeline">
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h3>People and Safeguarding Administrator</h3>
+                        <p><strong>Yorkshire Cricket Foundation</strong></p>
+                        <p>May 2025 - Present</p>
+                        <p>Coordinating 30+ training and workshop sessions across Yorkshire during organizational merger</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h3>Compliance Administrator</h3>
+                        <p><strong>Birmingham City Council</strong></p>
+                        <p>Apr 2024 - May 2025</p>
+                        <p>Managed large-scale compliance project involving 4,000+ employees, achieving 40% process improvement</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h3>People Administrator</h3>
+                        <p><strong>Yorkshire County Cricket Club</strong></p>
+                        <p>May 2023 - Apr 2024</p>
+                        <p>Managed HRIS migration and supported 200+ staff through organizational change</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content" style="background: linear-gradient(135deg, #f0f4f8 0%, #fff 100%); border: 2px solid #2c5282;">
+                        <h3 style="color: #2c5282;">MSc Organisational Psychology</h3>
+                        <p><strong>University of Leeds</strong></p>
+                        <p>2022 - 2023</p>
+                        <p>Merit • Dissertation on workplace wellbeing and organizational support</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h3>Chairperson, Mental Health Project</h3>
+                        <p><strong>Rotaract Club of Madras North</strong></p>
+                        <p>Jun 2021 - Apr 2022</p>
+                        <p>Organized 10+ mental health awareness events reaching 500+ participants</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content" style="background: linear-gradient(135deg, #f0f4f8 0%, #fff 100%); border: 2px solid #2c5282;">
+                        <h3 style="color: #2c5282;">BSc Psychology</h3>
+                        <p><strong>University of Madras</strong></p>
+                        <p>2019 - 2022</p>
+                        <p>First Class • Specialized in experimental psychology and resilience research</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <div class="contact-links">
+                <a href="mailto:avni.1210_@protonmail.com?subject=Enquiry%20from%20your%20portfolio&body=Hi%20Avanthika,%0D%0A%0D%0A" aria-label="Email Avanthika via your default mail app">📧 Email</a>
+                <a href="https://linkedin.com/in/avanthikas" target="_blank" rel="noopener noreferrer" aria-label="View Avanthika's LinkedIn profile">💼 LinkedIn</a>
+                <a href="tel:+447493384707" aria-label="Call Avanthika">📱 Phone</a>
+                <a href="https://wa.me/447493384707" target="_blank" rel="noopener noreferrer" aria-label="Message Avanthika on WhatsApp">💬 WhatsApp</a>
+            </div>
+            <p style="margin-top: 2rem; color: rgba(255,255,255,0.8); font-size: 0.9rem;">
+                avni.1210_@protonmail.com • +44 7493 384707
+            </p>
+        </div>
+    </section>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    const target = document.querySelector(href);
+                    if (target) {
+                        const prefersReduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                        target.scrollIntoView({
+                            behavior: prefersReduce ? 'auto' : 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+
+        // Active navigation highlighting
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        function highlightNav() {
+            const scrollY = window.pageYOffset;
+            
+            sections.forEach(section => {
+                const sectionHeight = section.offsetHeight;
+                const sectionTop = section.offsetTop - 100;
+                const sectionId = section.getAttribute('id');
+                
+                if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+                    navLinks.forEach(link => {
+                        link.classList.remove('active');
+                        if (link.getAttribute('href') === `#${sectionId}`) {
+                            link.classList.add('active');
+                        }
+                    });
+                }
+            });
+        }
+
+        window.addEventListener('scroll', highlightNav);
+        window.addEventListener('load', highlightNav);
+    </script>
+</body>
+</html>
